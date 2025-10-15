@@ -1,0 +1,12 @@
+C:\Users\sweetwater\source\repos\ToDoList\ToDoList\bin\Debug\ToDoList.exe.config
+C:\Users\sweetwater\source\repos\ToDoList\ToDoList\bin\Debug\ToDoList.exe
+C:\Users\sweetwater\source\repos\ToDoList\ToDoList\bin\Debug\ToDoList.pdb
+C:\Users\sweetwater\source\repos\ToDoList\ToDoList\obj\Debug\ToDoList.csproj.AssemblyReference.cache
+C:\Users\sweetwater\source\repos\ToDoList\ToDoList\obj\Debug\ToDoList.Properties.Resources.resources
+C:\Users\sweetwater\source\repos\ToDoList\ToDoList\obj\Debug\ToDoList.csproj.GenerateResource.cache
+C:\Users\sweetwater\source\repos\ToDoList\ToDoList\obj\Debug\ToDoList.csproj.CoreCompileInputs.cache
+C:\Users\sweetwater\source\repos\ToDoList\ToDoList\obj\Debug\ToDoList.exe
+C:\Users\sweetwater\source\repos\ToDoList\ToDoList\obj\Debug\ToDoList.pdb
+C:\Users\sweetwater\source\repos\ToDoList\ToDoList\obj\Debug\ToDoList.exe.config
+C:\Users\sweetwater\source\repos\ToDoList\ToDoList\obj\Debug\ToDoList.MainForm.resources
+C:\Users\sweetwater\source\repos\ToDoList\ToDoList\obj\Debug\ToDoList.FormAddTask.resources
